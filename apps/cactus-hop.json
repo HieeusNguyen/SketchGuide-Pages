@@ -1,9 +1,9 @@
 {
   "name": "Cactus Hop",
-  "tagline": "A pixel-art endless runner you can play with one tap.",
+  "tagline": "A pixel-art endless runner. Tap to jump, hold to duck.",
   "description": "Tap to jump over cacti, dodge flying birds, and see how far you can run. Cactus Hop is quick to pick up, hard to put down, and free to play.",
   "features": [
-    "Simple one-tap controls",
+    "Simple controls: tap to jump, hold to duck",
     "Three pixel-art maps: Classic, Desert, and Neon",
     "Chase your best score and revive with a rewarded ad",
     "Sound and haptic feedback you can switch on or off",
@@ -13,12 +13,82 @@
     "accent": "#2f855a",
     "homeBackground": "#f7f3e8"
   },
+  "privacy": {
+    "updated": "December 3, 2026",
+    "intro": "Cactus Hop is a free pixel-art endless runner game for iPhone and iPad. This Privacy Policy explains what information the game and the services it uses collect, why, and the choices you have.",
+    "sections": [
+      {
+        "title": "Information Stored on Your Device",
+        "paragraphs": ["Cactus Hop does not require an account and does not ask for your name, email address, or contacts. The game stores the following only on your device:"],
+        "items": [
+          { "label": "Game preferences", "text": "Sound, haptics, language, and selected map." },
+          { "label": "Best score", "text": "Your highest score, shown on the home screen." }
+        ]
+      },
+      {
+        "title": "Advertising",
+        "paragraphs": [
+          "Cactus Hop is free and supported by ads served by Google AdMob. To show and measure ads, Google may collect information from your device, such as:"
+        ],
+        "items": [
+          { "label": "Device identifiers", "text": "The Apple advertising identifier (IDFA), only if you allow tracking when iOS asks, and identifiers that are specific to the app." },
+          { "label": "Device and network information", "text": "Device model, operating system version, language, and IP address, which can be used to estimate an approximate (not precise) location." },
+          { "label": "Ad interaction data", "text": "Which ads were shown and whether you tapped or watched them." },
+          { "label": "Diagnostic data", "text": "Information about ad loading performance and errors." }
+        ]
+      },
+      {
+        "title": "Tracking and Consent",
+        "paragraphs": [
+          "The first time you open Cactus Hop, iOS asks whether the app may track your activity across other companies' apps and websites. If you choose Ask App Not to Track, the advertising identifier is not shared and ads are less personalized. You can change this at any time in iOS Settings, Privacy & Security, Tracking.",
+          "In regions where consent is required, such as the European Economic Area and the United Kingdom, a consent form from Google explains how your data is used for ads and lets you choose. You can review or change your choice later by opening Settings in the game and tapping Privacy."
+        ]
+      },
+      {
+        "title": "Game Configuration",
+        "paragraphs": ["Cactus Hop uses Google Firebase Remote Config to adjust game and ad settings without an app update. Firebase uses an app instance identifier and basic device information to deliver these settings. It is not used to identify you personally."]
+      },
+      {
+        "title": "Playing Offline",
+        "paragraphs": ["You can play Cactus Hop without an internet connection. When you are offline, no ads are loaded and no information is sent to Google AdMob or Firebase."]
+      },
+      {
+        "title": "How Information Is Used",
+        "paragraphs": ["Information is used to run the game, remember your preferences and best score, show ads that keep the game free, measure ad performance, and keep the game working reliably. We do not sell your personal information."]
+      },
+      {
+        "title": "Third-Party Services",
+        "paragraphs": ["Google AdMob, the Google User Messaging Platform, and Google Firebase process data according to Google's own policies. Learn more at policies.google.com/privacy and policies.google.com/technologies/partner-sites."]
+      },
+      {
+        "title": "Children's Privacy",
+        "paragraphs": ["Cactus Hop is a general-audience game and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us through the support page."]
+      },
+      {
+        "title": "Data Retention",
+        "paragraphs": ["Preferences and your best score stay on your device until you reset them in Settings or delete the app. Data collected by Google is retained according to Google's policies."]
+      },
+      {
+        "title": "Your Choices",
+        "items": [
+          { "text": "Allow or deny tracking in iOS Settings, Privacy & Security, Tracking." },
+          { "text": "Review or change your ad consent choices in the game's Settings under Privacy." },
+          { "text": "Play offline to avoid loading ads." },
+          { "text": "Delete Cactus Hop from your device to remove all locally stored data." }
+        ]
+      },
+      {
+        "title": "Changes to This Policy",
+        "paragraphs": ["We may update this Privacy Policy from time to time. The date at the top of this page shows when it was last updated."]
+      }
+    ]
+  },
   "support": {
     "intro": "Need help with Cactus Hop? Use the guidance below for common issues.",
     "topics": [
       {
         "title": "Playing the Game",
-        "body": "Tap the screen to jump over obstacles. The game speeds up the longer you run. Pick a map from the home screen before you start."
+        "body": "Tap the right side of the screen to jump over cacti and hold the left side to duck under birds. The game speeds up the longer you run. Pick a map from the home screen before you start."
       },
       {
         "title": "Ads and Reviving",

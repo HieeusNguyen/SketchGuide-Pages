@@ -1,7 +1,51 @@
 {
   "name": "SketchGuide",
   "description": "SketchGuide helps you practice drawing with traceable sketch references, camera-assisted tracing, and a growing library of beginner-friendly templates.",
-  "privacyUrl": "./privacy.html",
+  "privacy": {
+    "updated": "October 4, 2026",
+    "intro": "SketchGuide is a drawing practice app that helps users trace sketch references with camera-assisted and lightbox-style tools. This Privacy Policy explains what information the app uses and why.",
+    "sections": [
+      {
+        "title": "Information We Collect",
+        "paragraphs": ["SketchGuide does not require you to create an account. The app may process or collect the following information:"],
+        "items": [
+          { "label": "Camera access", "text": "Used only to show the live camera preview for tracing. Camera frames are processed on your device and are not uploaded by SketchGuide." },
+          { "label": "Photo library access", "text": "Used when you choose to save a captured drawing image to your photo library." },
+          { "label": "Purchase information", "text": "Subscription purchases and restores are handled by Apple through the App Store." },
+          { "label": "Crash data", "text": "Non-personal crash diagnostics may be collected to improve app stability and functionality." },
+          { "label": "App preferences", "text": "Settings such as language, opacity, haptics, sound, and kid-safe mode may be stored locally on your device." }
+        ]
+      },
+      {
+        "title": "Advertising and Tracking",
+        "paragraphs": ["SketchGuide may display ads to non-subscribed users. SketchGuide does not use the Apple App Tracking Transparency framework to track you across apps and websites owned by other companies."]
+      },
+      {
+        "title": "How We Use Information",
+        "paragraphs": ["Information is used to provide core app features, save your preferences, process purchases through Apple, improve reliability, and support the drawing experience."]
+      },
+      {
+        "title": "Children's Privacy",
+        "paragraphs": ["SketchGuide is designed to be safe and simple for drawing practice. The app does not require account creation or knowingly collect personal information from children. If you believe a child has provided personal information, please contact us through the support page."]
+      },
+      {
+        "title": "Third-Party Services",
+        "paragraphs": ["SketchGuide may use Apple services for purchases and system permissions. The app may also use app diagnostics or advertising services to support reliability and free access. These services process data according to their own privacy policies."]
+      },
+      {
+        "title": "Data Retention",
+        "paragraphs": ["Local preferences remain on your device until you delete the app or change the settings. Purchase records are managed by Apple. Crash diagnostics, if collected, are retained only as needed to improve app stability."]
+      },
+      {
+        "title": "Your Choices",
+        "items": [
+          { "text": "You can disable camera or photo permissions in iOS Settings." },
+          { "text": "You can manage or cancel subscriptions in your Apple ID subscription settings." },
+          { "text": "You can delete SketchGuide from your device to remove local app preferences." }
+        ]
+      }
+    ]
+  },
   "support": {
     "intro": "Need help with SketchGuide? Use the guidance below for common issues.",
     "topics": [

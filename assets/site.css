@@ -10,6 +10,7 @@ p, li { font-size: 16px; line-height: 1.65; }
 body[data-page="home"] p { font-size: 18px; line-height: 1.6; }
 a { color: var(--accent); font-weight: 700; }
 .intro { color: #4b5563; margin-bottom: 28px; }
+.updated { color: #6b7280; margin-bottom: 28px; }
 .tagline { color: #4b5563; font-size: 20px; font-weight: 600; margin: 0 0 4px; }
 .features { padding-left: 22px; }
 .features li { font-size: 17px; }
