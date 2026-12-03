@@ -1,0 +1,46 @@
+{
+  "name": "Cactus Hop",
+  "tagline": "A pixel-art endless runner you can play with one tap.",
+  "description": "Tap to jump over cacti, dodge flying birds, and see how far you can run. Cactus Hop is quick to pick up, hard to put down, and free to play.",
+  "features": [
+    "Simple one-tap controls",
+    "Three pixel-art maps: Classic, Desert, and Neon",
+    "Chase your best score and revive with a rewarded ad",
+    "Sound and haptic feedback you can switch on or off",
+    "Available in English, Vietnamese, Spanish, and Brazilian Portuguese"
+  ],
+  "theme": {
+    "accent": "#2f855a",
+    "homeBackground": "#f7f3e8"
+  },
+  "support": {
+    "intro": "Need help with Cactus Hop? Use the guidance below for common issues.",
+    "topics": [
+      {
+        "title": "Playing the Game",
+        "body": "Tap the screen to jump over obstacles. The game speeds up the longer you run. Pick a map from the home screen before you start."
+      },
+      {
+        "title": "Ads and Reviving",
+        "body": "Cactus Hop is free and supported by ads. After a crash you can choose to watch a short rewarded ad to revive and keep your run going. Watching is always optional."
+      },
+      {
+        "title": "Ad Privacy Choices",
+        "body": "To review or change your ad consent choices, open Settings on the home screen and tap Privacy. You can also turn off ad tracking in iOS Settings, Privacy & Security, Tracking."
+      },
+      {
+        "title": "Sound, Haptics, and Language",
+        "body": "Sound and haptics can be turned on or off in the in-app Settings. The game follows your device language and can be changed in Settings."
+      },
+      {
+        "title": "Best Score",
+        "body": "Your best score is saved on this device. Deleting the app or tapping Reset next to your best score in Settings clears it."
+      }
+    ],
+    "contact": {
+      "text": "For support, please open an issue on the",
+      "linkLabel": "Cactus Hop GitHub repository",
+      "url": "https://github.com/HieeusNguyen/DinoRun/issues"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "SketchGuide",
+  "description": "SketchGuide helps you practice drawing with traceable sketch references, camera-assisted tracing, and a growing library of beginner-friendly templates.",
+  "privacyUrl": "./privacy.html",
+  "support": {
+    "intro": "Need help with SketchGuide? Use the guidance below for common issues.",
+    "topics": [
+      {
+        "title": "Camera Permission",
+        "body": "If camera tracing is unavailable, open iOS Settings, find SketchGuide, and enable Camera access. You can continue using lightbox mode without camera access."
+      },
+      {
+        "title": "Saving Drawings",
+        "body": "To save a captured drawing, allow SketchGuide to add images to your photo library when iOS asks for permission."
+      },
+      {
+        "title": "Restore Purchases",
+        "body": "If you bought SketchGuide Pro and do not see Pro features, open Settings in the app and tap Restore Purchases. Purchases are managed by Apple through your Apple ID."
+      },
+      {
+        "title": "Subscriptions",
+        "body": "You can manage or cancel your subscription from iOS Settings, Apple ID, Subscriptions."
+      }
+    ],
+    "contact": {
+      "text": "For support, please open an issue on the",
+      "linkLabel": "SketchGuide GitHub repository",
+      "url": "https://github.com/HieeusNguyen/SketchGuide/issues"
+    }
+  }
+}
