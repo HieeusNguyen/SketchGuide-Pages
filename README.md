@@ -11,7 +11,7 @@ Base URL: `https://hieeusnguyen.github.io/SketchGuide-Pages/`
 | App | Marketing | Support | Privacy |
 | --- | --- | --- | --- |
 | SketchGuide | `/` | `/support.html` | `/privacy.html` |
-| Cactus Hop | `/?app=cactus-hop` | `/support.html?app=cactus-hop` | `/privacy.html?app=cactus-hop` |
+| Foxaroo | `/?app=cactus-hop` | `/support.html?app=cactus-hop` | `/privacy.html?app=cactus-hop` |
 
 ## Adding an app
 

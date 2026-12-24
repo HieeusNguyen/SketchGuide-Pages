@@ -1,34 +1,37 @@
 {
-  "name": "Cactus Hop",
-  "tagline": "A pixel-art endless runner. Tap to jump, hold to duck.",
-  "description": "Tap to jump over cacti, dodge flying birds, and see how far you can run. Cactus Hop is quick to pick up, hard to put down, and free to play.",
+  "name": "Foxaroo",
+  "tagline": "A colorful animal runner. Tap to jump, hold to duck.",
+  "description": "Meet Foxaroo, a quick little fox with a nose for coins. Hop over cacti, duck under bees and owls, and see how far you can run. Foxaroo is quick to pick up, hard to put down, and free to play.",
   "features": [
     "Simple controls: tap to jump, hold to duck",
-    "Three pixel-art maps: Classic, Desert, and Neon",
-    "Chase your best score and revive with a rewarded ad",
+    "Six cartoon worlds: Desert, Snowfield, Crystal Cave, Sunny Beach, Sugar Hills, and Volcano",
+    "Eight animal runners, each with its own ability",
+    "Power-ups, boss encounters, and a two-runner DUO mode",
+    "Collect coins to unlock runners, colors, hats, and trails",
     "Sound and haptic feedback you can switch on or off",
     "Available in English, Vietnamese, Spanish, and Brazilian Portuguese"
   ],
   "theme": {
-    "accent": "#2f855a",
-    "homeBackground": "#f7f3e8"
+    "accent": "#b8420c",
+    "homeBackground": "#fff4e6"
   },
   "privacy": {
-    "updated": "December 3, 2026",
-    "intro": "Cactus Hop is a free pixel-art endless runner game for iPhone and iPad. This Privacy Policy explains what information the game and the services it uses collect, why, and the choices you have.",
+    "updated": "December 24, 2026",
+    "intro": "Foxaroo is a free endless runner game for iPhone and iPad. This Privacy Policy explains what information the game and the services it uses collect, why, and the choices you have.",
     "sections": [
       {
         "title": "Information Stored on Your Device",
-        "paragraphs": ["Cactus Hop does not require an account and does not ask for your name, email address, or contacts. The game stores the following only on your device:"],
+        "paragraphs": ["Foxaroo does not require an account and does not ask for your name, email address, or contacts. The game stores the following only on your device:"],
         "items": [
-          { "label": "Game preferences", "text": "Sound, haptics, language, and selected map." },
-          { "label": "Best score", "text": "Your highest score, shown on the home screen." }
+          { "label": "Game preferences", "text": "Sound, haptics, language, selected map and mode, and on-screen button layout." },
+          { "label": "Best scores", "text": "Your highest scores in Endless and DUO modes." },
+          { "label": "Coins and items", "text": "Your coin balance, the runners, colors, hats, and trails you have unlocked, and whether Remove Ads or the Legend Pack is active." }
         ]
       },
       {
         "title": "Advertising",
         "paragraphs": [
-          "Cactus Hop is free and supported by ads served by Google AdMob. To show and measure ads, Google may collect information from your device, such as:"
+          "Foxaroo is free and supported by ads served by Google AdMob. To show and measure ads, Google may collect information from your device, such as:"
         ],
         "items": [
           { "label": "Device identifiers", "text": "The Apple advertising identifier (IDFA), only if you allow tracking when iOS asks, and identifiers that are specific to the app." },
@@ -38,35 +41,39 @@
         ]
       },
       {
+        "title": "In-App Purchases",
+        "paragraphs": ["Optional purchases (Remove Ads, Legend Pack, and coins) are processed by Apple through your Apple Account. We do not receive your payment card details. The game only checks with Apple which purchases are active so it can unlock them."]
+      },
+      {
         "title": "Tracking and Consent",
         "paragraphs": [
-          "The first time you open Cactus Hop, iOS asks whether the app may track your activity across other companies' apps and websites. If you choose Ask App Not to Track, the advertising identifier is not shared and ads are less personalized. You can change this at any time in iOS Settings, Privacy & Security, Tracking.",
+          "The first time you open Foxaroo, iOS asks whether the app may track your activity across other companies' apps and websites. If you choose Ask App Not to Track, the advertising identifier is not shared and ads are less personalized. You can change this at any time in iOS Settings, Privacy & Security, Tracking.",
           "In regions where consent is required, such as the European Economic Area and the United Kingdom, a consent form from Google explains how your data is used for ads and lets you choose. You can review or change your choice later by opening Settings in the game and tapping Privacy."
         ]
       },
       {
         "title": "Game Configuration",
-        "paragraphs": ["Cactus Hop uses Google Firebase Remote Config to adjust game and ad settings without an app update. Firebase uses an app instance identifier and basic device information to deliver these settings. It is not used to identify you personally."]
+        "paragraphs": ["Foxaroo uses Google Firebase Remote Config to adjust game and ad settings without an app update. Firebase uses an app instance identifier and basic device information to deliver these settings. It is not used to identify you personally."]
       },
       {
         "title": "Playing Offline",
-        "paragraphs": ["You can play Cactus Hop without an internet connection. When you are offline, no ads are loaded and no information is sent to Google AdMob or Firebase."]
+        "paragraphs": ["You can play Foxaroo without an internet connection. When you are offline, no ads are loaded and no information is sent to Google AdMob or Firebase."]
       },
       {
         "title": "How Information Is Used",
-        "paragraphs": ["Information is used to run the game, remember your preferences and best score, show ads that keep the game free, measure ad performance, and keep the game working reliably. We do not sell your personal information."]
+        "paragraphs": ["Information is used to run the game, remember your preferences and progress, unlock purchases, show ads that keep the game free, measure ad performance, and keep the game working reliably. We do not sell your personal information."]
       },
       {
         "title": "Third-Party Services",
-        "paragraphs": ["Google AdMob, the Google User Messaging Platform, and Google Firebase process data according to Google's own policies. Learn more at policies.google.com/privacy and policies.google.com/technologies/partner-sites."]
+        "paragraphs": ["Apple processes purchases according to its own policies, described at apple.com/legal/privacy. Google AdMob, the Google User Messaging Platform, and Google Firebase process data according to Google's own policies. Learn more at policies.google.com/privacy and policies.google.com/technologies/partner-sites."]
       },
       {
         "title": "Children's Privacy",
-        "paragraphs": ["Cactus Hop is a general-audience game and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us through the support page."]
+        "paragraphs": ["Foxaroo is a general-audience game and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us through the support page."]
       },
       {
         "title": "Data Retention",
-        "paragraphs": ["Preferences and your best score stay on your device until you reset them in Settings or delete the app. Data collected by Google is retained according to Google's policies."]
+        "paragraphs": ["Preferences, scores, coins, and items stay on your device until you delete the app. You can clear your best scores at any time in Settings. Data collected by Google is retained according to Google's policies."]
       },
       {
         "title": "Your Choices",
@@ -74,7 +81,7 @@
           { "text": "Allow or deny tracking in iOS Settings, Privacy & Security, Tracking." },
           { "text": "Review or change your ad consent choices in the game's Settings under Privacy." },
           { "text": "Play offline to avoid loading ads." },
-          { "text": "Delete Cactus Hop from your device to remove all locally stored data." }
+          { "text": "Delete Foxaroo from your device to remove all locally stored data." }
         ]
       },
       {
@@ -84,15 +91,19 @@
     ]
   },
   "support": {
-    "intro": "Need help with Cactus Hop? Use the guidance below for common issues.",
+    "intro": "Need help with Foxaroo? Use the guidance below for common issues.",
     "topics": [
       {
         "title": "Playing the Game",
-        "body": "Tap the right side of the screen to jump over cacti and hold the left side to duck under birds. The game speeds up the longer you run. Pick a map from the home screen before you start."
+        "body": "Tap the right side of the screen to jump over cacti and hold the left side to duck under flying obstacles. The game speeds up the longer you run. Pick a mode, a map, and a runner on the home screen before you start."
       },
       {
         "title": "Ads and Reviving",
-        "body": "Cactus Hop is free and supported by ads. After a crash you can choose to watch a short rewarded ad to revive and keep your run going. Watching is always optional."
+        "body": "Foxaroo is free and supported by ads. Once per run, after a crash, you can revive by watching a short rewarded ad or spending 100 coins. Reviving is always optional, and it is free if you own Remove Ads."
+      },
+      {
+        "title": "Purchases and Restoring",
+        "body": "Remove Ads turns off app-open ads, and the Legend Pack unlocks exclusive looks. If you reinstall the game or switch devices, open the shop and tap Restore purchases to get both back. Coins, and the items you unlock with them, are stored only on your device and cannot be restored."
       },
       {
         "title": "Ad Privacy Choices",
@@ -104,13 +115,13 @@
       },
       {
         "title": "Best Score",
-        "body": "Your best score is saved on this device. Deleting the app or tapping Reset next to your best score in Settings clears it."
+        "body": "Your best scores are saved on this device. Deleting the app or tapping Reset in Settings clears them."
       }
     ],
     "contact": {
-      "text": "For support, please open an issue on the",
-      "linkLabel": "Cactus Hop GitHub repository",
-      "url": "https://github.com/HieeusNguyen/DinoRun/issues"
+      "text": "For support, please open an issue on our",
+      "linkLabel": "support page on GitHub",
+      "url": "https://github.com/HieeusNguyen/SketchGuide-Pages/issues"
     }
   }
 }
