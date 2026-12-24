@@ -16,7 +16,7 @@
     "homeBackground": "#fff4e6"
   },
   "privacy": {
-    "updated": "December 24, 2026",
+    "updated": "December 25, 2026",
     "intro": "Foxaroo is a free endless runner game for iPhone and iPad. This Privacy Policy explains what information the game and the services it uses collect, why, and the choices you have.",
     "sections": [
       {
@@ -48,7 +48,7 @@
         "title": "Tracking and Consent",
         "paragraphs": [
           "The first time you open Foxaroo, iOS asks whether the app may track your activity across other companies' apps and websites. If you choose Ask App Not to Track, the advertising identifier is not shared and ads are less personalized. You can change this at any time in iOS Settings, Privacy & Security, Tracking.",
-          "In regions where consent is required, such as the European Economic Area and the United Kingdom, a consent form from Google explains how your data is used for ads and lets you choose. You can review or change your choice later by opening Settings in the game and tapping Privacy."
+          "In regions where consent is required, such as the European Economic Area and the United Kingdom, a consent form from Google explains how your data is used for ads and lets you choose. In those regions, you can review or change your choice later by opening Settings in the game and tapping Privacy."
         ]
       },
       {
@@ -79,7 +79,7 @@
         "title": "Your Choices",
         "items": [
           { "text": "Allow or deny tracking in iOS Settings, Privacy & Security, Tracking." },
-          { "text": "Review or change your ad consent choices in the game's Settings under Privacy." },
+          { "text": "Where consent is required, review or change your ad consent choices in the game's Settings under Privacy." },
           { "text": "Play offline to avoid loading ads." },
           { "text": "Delete Foxaroo from your device to remove all locally stored data." }
         ]
@@ -107,7 +107,7 @@
       },
       {
         "title": "Ad Privacy Choices",
-        "body": "To review or change your ad consent choices, open Settings on the home screen and tap Privacy. You can also turn off ad tracking in iOS Settings, Privacy & Security, Tracking."
+        "body": "You can turn off ad tracking at any time in iOS Settings, Privacy & Security, Tracking. In regions where ad consent is required, such as the European Economic Area and the United Kingdom, you can also review or change your choices by opening Settings on the home screen and tapping Privacy. The Privacy button is not shown in other regions."
       },
       {
         "title": "Sound, Haptics, and Language",
