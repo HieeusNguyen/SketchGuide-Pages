@@ -42,7 +42,7 @@
       },
       {
         "title": "In-App Purchases",
-        "paragraphs": ["Optional purchases (Remove Ads, Legend Pack, and coins) are processed by Apple through your Apple Account. We do not receive your payment card details. The game only checks with Apple which purchases are active so it can unlock them."]
+        "paragraphs": ["Optional purchases (the Remove Ads subscription, the Legend Pack, and coins) are processed by Apple through your Apple Account. We do not receive your payment card details. The game only checks with Apple which purchases are active so it can unlock them."]
       },
       {
         "title": "Tracking and Consent",
@@ -99,11 +99,11 @@
       },
       {
         "title": "Ads and Reviving",
-        "body": "Foxaroo is free and supported by ads. Once per run, after a crash, you can revive by watching a short rewarded ad or spending 100 coins. Reviving is always optional, and it is free if you own Remove Ads."
+        "body": "Foxaroo is free and supported by ads. Once per run, after a crash, you can revive by watching a short rewarded ad or spending 100 coins. Reviving is always optional, and it is free while your Remove Ads subscription is active."
       },
       {
         "title": "Purchases and Restoring",
-        "body": "Remove Ads turns off app-open ads, and the Legend Pack unlocks exclusive looks. If you reinstall the game or switch devices, open the shop and tap Restore purchases to get both back. Coins, and the items you unlock with them, are stored only on your device and cannot be restored."
+        "body": "Remove Ads is a monthly or yearly subscription that turns off app-open ads and gives you one free revive per run. It renews automatically until you cancel it in your Apple Account settings, at least 24 hours before the renewal date. The Legend Pack is a one-time purchase that unlocks exclusive looks. If you reinstall the game or switch devices, open the shop and tap Restore purchases to get both back. Coins, and the items you unlock with them, are stored only on your device and cannot be restored."
       },
       {
         "title": "Ad Privacy Choices",
