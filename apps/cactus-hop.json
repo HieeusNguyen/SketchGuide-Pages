@@ -16,12 +16,12 @@
     "homeBackground": "#fff4e6"
   },
   "privacy": {
-    "updated": "December 27, 2026",
+    "updated": "January 1, 2027",
     "intro": "Foxaroo is a free endless runner game for iPhone and iPad. This Privacy Policy explains what information the game and the services it uses collect, why, and the choices you have.",
     "sections": [
       {
         "title": "Information Stored on Your Device",
-        "paragraphs": ["Foxaroo does not require an account and does not ask for your name, email address, or contacts. The game stores the following only on your device:"],
+        "paragraphs": ["Foxaroo does not require an account and does not ask for your name, email address, or contacts. The game saves the following on your device. Some of it, such as the score of a run or the map you play, is also included in the usage data described under Analytics."],
         "items": [
           { "label": "Game preferences", "text": "Sound, haptics, language, selected map and mode, and on-screen button layout." },
           { "label": "Best scores", "text": "Your highest scores in Endless and DUO modes." },
@@ -45,10 +45,37 @@
         "paragraphs": ["Optional purchases (the Remove Ads subscription, the Legend Pack, and coins) are processed by Apple through your Apple Account. We do not receive your payment card details. The game only checks with Apple which purchases are active so it can unlock them."]
       },
       {
+        "title": "Analytics",
+        "paragraphs": [
+          "Foxaroo uses Google Analytics for Firebase to understand how the game is played and decide what to improve.",
+          "Analytics in Foxaroo does not use the Apple advertising identifier (IDFA), and we do not use analytics data to personalize ads. Where consent is required, analytics stays off unless you agree in the consent form.",
+          "When analytics is on, Google may collect:"
+        ],
+        "items": [
+          { "label": "Gameplay", "text": "When a run starts and ends, the mode, map, and animal you play, your score and the coins you collect, whether you revive, and which screens you open." },
+          { "label": "Shop and purchases", "text": "Items you buy with coins, whether a purchase was completed, and the product and price of in-app purchases. Payment card details are never included." },
+          { "label": "Ads", "text": "Whether you watched a rewarded ad to the end." },
+          { "label": "App and device information", "text": "Identifiers that are specific to the app or its developer, device model, operating system version, language, how often and how long you play, and an approximate location estimated from your IP address." }
+        ]
+      },
+      {
+        "title": "Crash Reports",
+        "paragraphs": [
+          "Foxaroo uses Firebase Crashlytics to find and fix crashes. If the game crashes, a report is sent to Google the next time you open it with an internet connection.",
+          "Crash reports are used only to keep the game working reliably. They do not include your name or contact details, and they are not used for ads.",
+          "A crash report can include:"
+        ],
+        "items": [
+          { "label": "Crash details", "text": "What the game was doing when it crashed, the time, and the mode, map, and animal in play. If analytics is on, it also includes recent gameplay events." },
+          { "label": "Device information", "text": "Device model, operating system version, app version, and available memory and storage." },
+          { "label": "Installation identifier", "text": "A random identifier for this installation of the game, used to count how many players a crash affects." }
+        ]
+      },
+      {
         "title": "Tracking and Consent",
         "paragraphs": [
           "The first time you open Foxaroo, iOS asks whether the app may track your activity across other companies' apps and websites. If you choose Ask App Not to Track, the advertising identifier is not shared and ads are less personalized. You can change this at any time in iOS Settings, Privacy & Security, Tracking.",
-          "In regions where consent is required, such as the European Economic Area and the United Kingdom, a consent form from Google explains how your data is used for ads and lets you choose. In those regions, you can review or change your choice later by opening Settings in the game and tapping Privacy."
+          "In regions where consent is required, such as the European Economic Area, the United Kingdom, and Switzerland, a consent form from Google explains how your data is used and lets you choose. Your choice applies to ads and also decides whether analytics is turned on. In those regions, you can review or change your choice later by opening Settings in the game and tapping Privacy."
         ]
       },
       {
@@ -57,11 +84,11 @@
       },
       {
         "title": "Playing Offline",
-        "paragraphs": ["You can play Foxaroo without an internet connection. When you are offline, no ads are loaded and no information is sent to Google AdMob or Firebase."]
+        "paragraphs": ["You can play Foxaroo without an internet connection. When you are offline, no ads are loaded and no information is sent. Usage data and crash reports recorded while you were offline may be sent the next time you are online."]
       },
       {
         "title": "How Information Is Used",
-        "paragraphs": ["Information is used to run the game, remember your preferences and progress, unlock purchases, show ads that keep the game free, measure ad performance, and keep the game working reliably. We do not sell your personal information."]
+        "paragraphs": ["Information is used to run the game, remember your preferences and progress, unlock purchases, show ads that keep the game free, measure ad performance, understand how the game is played, and find and fix crashes. We do not sell your personal information."]
       },
       {
         "title": "Third-Party Services",
@@ -79,7 +106,7 @@
         "title": "Your Choices",
         "items": [
           { "text": "Allow or deny tracking in iOS Settings, Privacy & Security, Tracking." },
-          { "text": "Where consent is required, review or change your ad consent choices in the game's Settings under Privacy." },
+          { "text": "Where consent is required, review or change your choices for ads and analytics in the game's Settings under Privacy." },
           { "text": "Play offline to avoid loading ads." },
           { "text": "Delete Foxaroo from your device to remove all locally stored data." }
         ]
