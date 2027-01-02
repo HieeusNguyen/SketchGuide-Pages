@@ -1,0 +1,230 @@
+{
+  "name": "Spinory",
+  "tagline": "Flick it. Watch it blur. Feel it slow down.",
+  "description": "Spinory puts a whole collection of 3D fidget spinners in your pocket. Swipe for a hard launch, tap for an easy one, and let the spin run out at its own pace. Build your own spinner in the workshop and light it up with neon trails.",
+  "features": [
+    "127 spinners in 10 materials, from brushed metal to crystal and galaxy",
+    "A workshop to build your own from centers, wings, and colors",
+    "360° view to look at every spinner from any angle",
+    "Neon trails and Light Show patterns",
+    "Four challenges, with your best run, total turns, and top speed",
+    "Sound, haptics, Slow Spin, and Reduce Motion settings",
+    "Available in English, Vietnamese, Spanish, Brazilian Portuguese, French, German, Japanese, and Korean"
+  ],
+  "theme": {
+    "accent": "#204fea",
+    "homeBackground": "#edf1f7"
+  },
+  "privacy": {
+    "updated": "January 2, 2027",
+    "intro": "Spinory is a free fidget spinner game for iPhone and iPad, with an optional one-time purchase called Spinory Pro. This Privacy Policy explains what information the game and the services it uses collect, why, and the choices you have.",
+    "sections": [
+      {
+        "title": "Information Stored on Your Device",
+        "paragraphs": [
+          "Spinory does not require an account and does not ask for your name, email address, or contacts. The game saves the following on your device and does not send it to us:"
+        ],
+        "items": [
+          {
+            "label": "Game preferences",
+            "text": "Sound, haptics, speed readout, view angle, motion, and light effect settings."
+          },
+          {
+            "label": "Records",
+            "text": "Your best run, total turns, number of games, and top speed."
+          },
+          {
+            "label": "Your spinners",
+            "text": "The spinners you build and save in the workshop, and the one you played last."
+          },
+          {
+            "label": "Pro status",
+            "text": "Whether Spinory Pro is active, and any item you are trying for 24 hours."
+          }
+        ]
+      },
+      {
+        "title": "Photos",
+        "paragraphs": [
+          "If you choose to save your light art, Spinory asks for permission to add pictures to your photo library. It can only add pictures. It cannot see the photos you already have, and your light art is not sent to us."
+        ]
+      },
+      {
+        "title": "Advertising",
+        "paragraphs": [
+          "The free version of Spinory is supported by ads served by Google AdMob. With Spinory Pro, ads are not loaded. To show and measure ads, Google may collect information from your device, such as:"
+        ],
+        "items": [
+          {
+            "label": "Device identifiers",
+            "text": "The Apple advertising identifier (IDFA), only if you allow tracking when iOS asks, and identifiers that are specific to the app or its developer."
+          },
+          {
+            "label": "Device and network information",
+            "text": "Device model, operating system version, language, and IP address, which can be used to estimate an approximate (not precise) location."
+          },
+          {
+            "label": "Ad interaction data",
+            "text": "Which ads were shown and whether you tapped or watched them."
+          },
+          {
+            "label": "Diagnostic data",
+            "text": "Information about ad loading performance and errors."
+          }
+        ]
+      },
+      {
+        "title": "In-App Purchases",
+        "paragraphs": [
+          "Spinory Pro is an optional one-time purchase processed by Apple through your Apple Account. We do not receive your payment card details. The game only checks with Apple whether the purchase is active so it can unlock it."
+        ]
+      },
+      {
+        "title": "Analytics",
+        "paragraphs": [
+          "Spinory uses Google Analytics for Firebase to understand how the game is used and decide what to improve. It runs in both the free version and Spinory Pro. Google may collect:"
+        ],
+        "items": [
+          {
+            "label": "App usage",
+            "text": "When you first open the game, how often and how long you use it, app updates, and general information about screens viewed."
+          },
+          {
+            "label": "Purchases",
+            "text": "The product and price of in-app purchases. Payment card details are never included."
+          },
+          {
+            "label": "Ads",
+            "text": "Which ads were shown or tapped in the free version."
+          },
+          {
+            "label": "App and device information",
+            "text": "Identifiers that are specific to the app or its developer, the advertising identifier only if you allow tracking, device model, operating system version, language, and an approximate location estimated from your IP address."
+          }
+        ]
+      },
+      {
+        "title": "Crash Reports",
+        "paragraphs": [
+          "Spinory uses Firebase Crashlytics to find and fix crashes. If the game crashes, a report is sent to Google the next time you open it with an internet connection.",
+          "Crash reports are used only to keep the game working reliably. They do not include your name or contact details, and they are not used for ads.",
+          "A crash report can include:"
+        ],
+        "items": [
+          {
+            "label": "Crash details",
+            "text": "What the game was doing when it crashed, the time, and recent app usage events."
+          },
+          {
+            "label": "Device information",
+            "text": "Device model, operating system version, app version, and available memory and storage."
+          },
+          {
+            "label": "Installation identifier",
+            "text": "A random identifier for this installation of the game, used to count how many players a crash affects."
+          }
+        ]
+      },
+      {
+        "title": "Tracking and Consent",
+        "paragraphs": [
+          "In the free version, iOS asks whether the app may track your activity across other companies' apps and websites before the first ad is loaded. If you choose Ask App Not to Track, the advertising identifier is not shared and ads are less personalized. The game works the same either way. You can change this at any time in iOS Settings, Privacy & Security, Tracking.",
+          "In regions where consent is required, such as the European Economic Area, the United Kingdom, and Switzerland, a consent form from Google may explain how your data is used for ads and let you choose. Where this form applies, you can review or change your choice later by opening Settings in the game and tapping Ad privacy choices."
+        ]
+      },
+      {
+        "title": "Game Configuration",
+        "paragraphs": [
+          "Spinory uses Google Firebase Remote Config to adjust ad settings without an app update. Firebase uses an app instance identifier and basic device information to deliver these settings. It is not used to identify you personally."
+        ]
+      },
+      {
+        "title": "Playing Offline",
+        "paragraphs": [
+          "You can play Spinory without an internet connection. When you are offline, no ads are loaded and no information is sent. Usage data and crash reports recorded while you were offline may be sent the next time you are online."
+        ]
+      },
+      {
+        "title": "How Information Is Used",
+        "paragraphs": [
+          "Information is used to run the game, remember your preferences and progress, unlock Spinory Pro, show ads that keep the free version free, measure ad performance, understand how the game is used, and find and fix crashes. We do not sell your personal information for money."
+        ]
+      },
+      {
+        "title": "Third-Party Services",
+        "paragraphs": [
+          "Apple processes purchases according to its own policies, described at apple.com/legal/privacy. Google AdMob, the Google User Messaging Platform, and Google Firebase process data according to Google's own policies. Learn more at policies.google.com/privacy and policies.google.com/technologies/partner-sites."
+        ]
+      },
+      {
+        "title": "Children's Privacy",
+        "paragraphs": [
+          "Spinory is a general-audience game and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us through the support page."
+        ]
+      },
+      {
+        "title": "Data Retention and Deletion",
+        "paragraphs": [
+          "Preferences, records, and saved spinners stay on your device until you delete the app. Data collected by Google is retained according to Google's policies. To ask about deleting data collected through Spinory, contact us through the support page. Spinory has no accounts, so we may not be able to tell which data came from your device."
+        ]
+      },
+      {
+        "title": "Your Choices",
+        "items": [
+          {
+            "text": "Allow or deny tracking in iOS Settings, Privacy & Security, Tracking."
+          },
+          {
+            "text": "Where consent is required, review or change your ad choices in the game's Settings under Ad privacy choices."
+          },
+          {
+            "text": "Play offline to avoid loading ads, or get Spinory Pro to remove them."
+          },
+          {
+            "text": "Delete Spinory from your device to remove the data it stored there. Pictures you saved stay in your photo library."
+          }
+        ]
+      },
+      {
+        "title": "Changes to This Policy",
+        "paragraphs": [
+          "We may update this Privacy Policy from time to time. The date at the top of this page shows when it was last updated."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "intro": "Need help with Spinory? Use the guidance below for common issues.",
+    "topics": [
+      {
+        "title": "Spinning",
+        "body": "Swipe to launch the spinner. A faster swipe means a faster spin, in either direction. Tap for a gentle spin, and tap again to stop. Each material, center, and wing changes how fast a spinner goes and how long it keeps turning."
+      },
+      {
+        "title": "Building a Spinner",
+        "body": "Open the workshop, choose a center, drag wings into the blue slots, and pick a color. Save your spinner to use it again. Saved spinners are stored only on your device."
+      },
+      {
+        "title": "Ads and 24-Hour Trials",
+        "body": "The free version shows ads, including full-screen ads between screens. On the Spinory Pro screen for a locked item, you can choose to watch an ad to try that item for 24 hours."
+      },
+      {
+        "title": "Spinory Pro and Restoring",
+        "body": "Spinory Pro is a one-time purchase that unlocks everything and removes the ads. It is not a subscription. If you reinstall the game or switch devices, open the Spinory Pro screen and tap Restore, using the same Apple Account."
+      },
+      {
+        "title": "Ad Privacy Choices",
+        "body": "You can turn off ad tracking at any time in iOS Settings, Privacy & Security, Tracking. In regions where ad consent is required, you can also open Settings in the game and tap Ad privacy choices. The button is not shown in other regions."
+      },
+      {
+        "title": "Saving Light Art",
+        "body": "If a picture cannot be saved, open iOS Settings, find Spinory, and allow it to add photos."
+      }
+    ],
+    "contact": {
+      "text": "For support, please open an issue on our",
+      "linkLabel": "support page on GitHub",
+      "url": "https://github.com/HieeusNguyen/SketchGuide-Pages/issues"
+    }
+  }
+}

@@ -12,6 +12,7 @@ Base URL: `https://hieeusnguyen.github.io/SketchGuide-Pages/`
 | --- | --- | --- | --- |
 | SketchGuide | `/` | `/support.html` | `/privacy.html` |
 | Foxaroo | `/?app=cactus-hop` | `/support.html?app=cactus-hop` | `/privacy.html?app=cactus-hop` |
+| Spinory | `/?app=spinory` | `/support.html?app=spinory` | `/privacy.html?app=spinory` |
 
 ## Adding an app
 
