@@ -82,7 +82,9 @@
       {
         "title": "Analytics",
         "paragraphs": [
-          "Spinory uses Google Analytics for Firebase to understand how the game is used and decide what to improve. It runs in both the free version and Spinory Pro. Google may collect:"
+          "Spinory uses Google Analytics for Firebase to understand how the game is used and decide what to improve, in both the free version and Spinory Pro.",
+          "Analytics is off when you first open the game. Where consent is required, it stays off unless you agree in the consent form. Elsewhere, it is turned on once the game has confirmed that consent is not required. We do not use analytics data to personalize ads.",
+          "When analytics is on, Google may collect:"
         ],
         "items": [
           {
@@ -113,7 +115,7 @@
         "items": [
           {
             "label": "Crash details",
-            "text": "What the game was doing when it crashed, the time, and recent app usage events."
+            "text": "What the game was doing when it crashed, and the time. If analytics is on, it also includes recent app usage events."
           },
           {
             "label": "Device information",
@@ -129,7 +131,7 @@
         "title": "Tracking and Consent",
         "paragraphs": [
           "In the free version, iOS asks whether the app may track your activity across other companies' apps and websites before the first ad is loaded. If you choose Ask App Not to Track, the advertising identifier is not shared and ads are less personalized. The game works the same either way. You can change this at any time in iOS Settings, Privacy & Security, Tracking.",
-          "In regions where consent is required, such as the European Economic Area, the United Kingdom, and Switzerland, a consent form from Google may explain how your data is used for ads and let you choose. Where this form applies, you can review or change your choice later by opening Settings in the game and tapping Ad privacy choices."
+          "In regions where consent is required, such as the European Economic Area, the United Kingdom, and Switzerland, a consent form from Google explains how your data is used and lets you choose. Your choice applies to ads and also decides whether analytics is turned on. Where this form applies, you can review or change your choice later by opening Settings in the game and tapping Ad privacy choices."
         ]
       },
       {
@@ -175,7 +177,7 @@
             "text": "Allow or deny tracking in iOS Settings, Privacy & Security, Tracking."
           },
           {
-            "text": "Where consent is required, review or change your ad choices in the game's Settings under Ad privacy choices."
+            "text": "Where consent is required, review or change your choices for ads and analytics in the game's Settings under Ad privacy choices."
           },
           {
             "text": "Play offline to avoid loading ads, or get Spinory Pro to remove them."
@@ -214,7 +216,7 @@
       },
       {
         "title": "Ad Privacy Choices",
-        "body": "You can turn off ad tracking at any time in iOS Settings, Privacy & Security, Tracking. In regions where ad consent is required, you can also open Settings in the game and tap Ad privacy choices. The button is not shown in other regions."
+        "body": "You can turn off ad tracking at any time in iOS Settings, Privacy & Security, Tracking. In regions where ad consent is required, you can also review or change your choices for ads and analytics by opening Settings in the game and tapping Ad privacy choices. The button is not shown in other regions."
       },
       {
         "title": "Saving Light Art",
